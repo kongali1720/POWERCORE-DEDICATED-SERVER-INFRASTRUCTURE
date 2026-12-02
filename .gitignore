@@ -1,0 +1,38 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+credentials/
+
+# SSH private material
+id_rsa
+id_ed25519
+*.ppk
+
+# Local configuration
+config.local
+*.local
+
+# Runtime and temporary files
+*.log
+*.tmp
+*.bak
+.cache/
+__pycache__/
+*.py[cod]
+
+# Dependencies and virtual environments
+.venv/
+venv/
+node_modules/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

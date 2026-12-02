@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#071522">
+<meta name="description" content="POWERCORE Dedicated Server Infrastructure — Server Identification, Network Engineering and Secure Connectivity.">
+<title>POWERCORE | Dedicated Server Infrastructure</title>
+
+<style>
+:root {
+    --bg: #071522;
+    --panel: #10283d;
+    --gold: #d8b56d;
+    --green: #49c58a;
+    --text: #edf3f8;
+    --muted: #a9bdcc;
+    --border: #29465e;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(145deg, #06111e, #0b2032, #102b40);
+    color: var(--text);
+    line-height: 1.7;
+}
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 35px 22px 60px;
+}
+
+.hero {
+    text-align: center;
+    padding: 65px 20px;
+    border: 1px solid var(--border);
+    border-radius: 22px;
+    background: linear-gradient(135deg, #15334d, #091a2b);
+    box-shadow: 0 20px 65px #0005;
+}
+
+.eyebrow {
+    color: var(--gold);
+    letter-spacing: 4px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+h1 {
+    font-size: clamp(42px, 8vw, 76px);
+    letter-spacing: 5px;
+    margin: 18px 0 5px;
+}
+
+.subtitle {
+    color: var(--muted);
+    font-size: 18px;
+}
+
+.badges {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 9px;
+    margin: 28px 0;
+}
+
+.badge {
+    border: 1px solid #49647b;
+    border-radius: 30px;
+    padding: 6px 14px;
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+.server-ip {
+    color: var(--green);
+    font-family: monospace;
+    font-size: clamp(28px, 6vw, 43px);
+    font-weight: bold;
+    margin-top: 24px;
+}
+
+.ip-label {
+    color: var(--muted);
+    font-size: 11px;
+    letter-spacing: 3px;
+}
+
+section {
+    margin-top: 25px;
+    padding: 28px;
+    border: 1px solid var(--border);
+    border-radius: 17px;
+    background: rgba(16, 40, 61, .9);
+}
+
+h2 {
+    color: var(--gold);
+    font-size: 21px;
+    margin-bottom: 17px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 13px;
+}
+
+.item {
+    background: #142f46;
+    padding: 17px;
+    border-radius: 12px;
+    border: 1px solid #294b65;
+}
+
+.item small {
+    display: block;
+    color: var(--muted);
+    font-size: 12px;
+}
+
+.item strong {
+    display: block;
+    margin-top: 5px;
+    font-size: 16px;
+}
+
+p {
+    color: #d4e0e9;
+    margin-bottom: 12px;
+}
+
+ul {
+    padding-left: 23px;
+    color: #d4e0e9;
+}
+
+li {
+    margin: 8px 0;
+}
+
+.notice {
+    border-left: 3px solid var(--gold);
+    padding: 14px;
+    background: #1a354a;
+    border-radius: 0 9px 9px 0;
+    margin-top: 16px;
+}
+
+footer {
+    text-align: center;
+    padding: 40px 10px 10px;
+    color: var(--muted);
+}
+
+footer strong {
+    color: var(--gold);
+}
+
+@media(max-width:600px) {
+    .hero {
+        padding: 45px 15px;
+    }
+
+    section {
+        padding: 21px;
+    }
+}
+</style>
+</head>
+
+<body>
+<main class="container">
+
+<header class="hero">
+    <div class="eyebrow">SERVER IDENTIFICATION · NETWORK ENGINEERING</div>
+
+    <h1>POWERCORE</h1>
+
+    <div class="subtitle">
+        Dedicated Server Infrastructure
+    </div>
+
+    <div class="badges">
+        <span class="badge">DEDICATED VPS</span>
+        <span class="badge">UBUNTU 22.04 LTS</span>
+        <span class="badge">KVM VIRTUALIZATION</span>
+        <span class="badge">SECURE CONNECTIVITY</span>
+    </div>
+
+    <div class="server-ip">103.247.11.188</div>
+    <div class="ip-label">PUBLIC SERVER IPv4</div>
+</header>
+
+<section>
+    <h2>01 / Server Identification</h2>
+
+    <div class="grid">
+        <div class="item">
+            <small>Operating System</small>
+            <strong>Ubuntu 22.04.5 LTS</strong>
+        </div>
+
+        <div class="item">
+            <small>Virtualization</small>
+            <strong>KVM</strong>
+        </div>
+
+        <div class="item">
+            <small>Architecture</small>
+            <strong>x86-64</strong>
+        </div>
+
+        <div class="item">
+            <small>Compute Resources</small>
+            <strong>1 vCPU / 2 GB RAM</strong>
+        </div>
+
+        <div class="item">
+            <small>Storage</small>
+            <strong>40 GB</strong>
+        </div>
+
+        <div class="item">
+            <small>Public IPv4</small>
+            <strong>103.247.11.188</strong>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2>02 / Network Architecture</h2>
+
+    <p>
+        POWERCORE documents a dedicated VPS environment
+        with controlled administrative access and
+        host-level network security.
+    </p>
+
+    <p>
+        SSH was observed listening on TCP port 22
+        during the initial infrastructure inspection.
+    </p>
+
+    <div class="notice">
+        Public server identification does not mean
+        every network port or application service
+        is publicly accessible.
+    </div>
+</section>
+
+<section>
+    <h2>03 / Security & Access Control</h2>
+
+    <ul>
+        <li>Host-based firewall protection.</li>
+        <li>Restricted administrative SSH access.</li>
+        <li>Controlled network access policies.</li>
+        <li>Separation of public and internal information.</li>
+        <li>Credential and private-key protection.</li>
+    </ul>
+</section>
+
+<section>
+    <h2>04 / Infrastructure Development</h2>
+
+    <ul>
+        <li>API service deployment.</li>
+        <li>HTTPS and reverse proxy configuration.</li>
+        <li>Restricted SFTP file-transfer workflow.</li>
+        <li>Monitoring and operational logging.</li>
+        <li>End-to-end connectivity verification.</li>
+    </ul>
+
+    <div class="notice">
+        Planned services are not represented as active
+        until deployment and functional testing are complete.
+    </div>
+</section>
+
+<section>
+    <h2>05 / Technical Security Notice</h2>
+
+    <p>
+        Administrative source allowlists, private network
+        addresses, router credentials, device identifiers
+        and server secrets are intentionally excluded
+        from this public profile.
+    </p>
+
+    <p>
+        Infrastructure connectivity is not proof of funds,
+        payment authorization, bank confirmation,
+        settlement or transaction validity.
+    </p>
+</section>
+
+<footer>
+    <strong>POWERCORE — Dedicated Server Infrastructure</strong>
+
+    <p>BUILD · SECURE · ANALYZE · INNOVATE</p>
+
+    <p>Engineering Documentation by KONGALI1720</p>
+</footer>
+
+</main>
+</body>
+</html>
