@@ -1,4 +1,10 @@
 <p align="center">
+  <img src="assets/powercore-neon-server-infrastructure.png"
+       width="100%"
+       alt="POWERCORE Dedicated Server Infrastructure by KONGALI1720">
+</p>
+
+<p align="center">
   <img src="https://raw.githubusercontent.com/kongali1720/KongWallet-Payment-Gateway-API/main/kop_surat.jpg" width="100%" alt="KONGALI1720 Header">
 </p>
 
