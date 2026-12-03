@@ -53,6 +53,7 @@ This repository provides a public technical reference for the documented infrast
 | [Network Architecture](docs/NETWORK-ARCHITECTURE.md) | Network topology, security boundaries, service readiness, and verification |
 | [Deployment Guide](docs/DEPLOYMENT-GUIDE.md) | Deployment procedures, service verification, backup, rollback, and operational readiness |
 | [Infrastructure Overview](docs/INFRASTRUCTURE-OVERVIEW.md) | Server profile, network access summary, and infrastructure service status |
+| [Monitoring & Maintenance](docs/MONITORING-AND-MAINTENANCE.md) | CPU, memory, storage, SSH, firewall, logs, backups, and operational health reviews |
 | [Security Baseline](docs/SECURITY-BASELINE.md) | Firewall controls, SSH administration, secrets management, and security practices |
 
 ## 🌐 Public Server Identification
@@ -111,6 +112,7 @@ POWERCORE-DEDICATED-SERVER-INFRASTRUCTURE/
 ├── docs/
 │   ├── DEPLOYMENT-GUIDE.md
 │   ├── INFRASTRUCTURE-OVERVIEW.md
+│   ├── MONITORING-AND-MAINTENANCE.md
 │   ├── NETWORK-ARCHITECTURE.md
 │   └── SECURITY-BASELINE.md
 ├── scripts/
