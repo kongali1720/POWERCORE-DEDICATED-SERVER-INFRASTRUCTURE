@@ -37,6 +37,11 @@ jobs:
       - name: Validate Markdown and local links
         run: python3 scripts/docs-check.py
 
+      - name: Validate Python monitoring dashboard
+        run: |
+          python3 -m py_compile scripts/monitoring-dashboard.py
+          python3 scripts/monitoring-dashboard.py --self-test
+
       - name: Validate shell scripts
         shell: bash
         run: |
