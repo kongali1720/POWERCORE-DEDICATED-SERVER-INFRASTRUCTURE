@@ -18,6 +18,11 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
       - name: Check required project files
         shell: bash
         run: |
@@ -28,6 +33,9 @@ jobs:
               exit 1
             }
           done
+
+      - name: Validate Markdown and local links
+        run: python3 scripts/docs-check.py
 
       - name: Validate shell scripts
         shell: bash

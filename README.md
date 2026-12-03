@@ -50,8 +50,8 @@ This repository provides a public technical reference for the documented infrast
 
 | Document | Description |
 |---|---|
-| [Network Architecture](docs/NETWORK-ARCHITECTURE.md) |
-| [Deployment Guide](docs/DEPLOYMENT-GUIDE.md) | Deployment procedures, service verification, backup, rollback, and operational readiness | Current-state network diagram, planned architecture, network security, service readiness, and verification procedures |
+| [Network Architecture](docs/NETWORK-ARCHITECTURE.md) | Network topology, security boundaries, service readiness, and verification |
+| [Deployment Guide](docs/DEPLOYMENT-GUIDE.md) | Deployment procedures, service verification, backup, rollback, and operational readiness |
 | [Infrastructure Overview](docs/INFRASTRUCTURE-OVERVIEW.md) | Server profile, network access summary, and infrastructure service status |
 | [Security Baseline](docs/SECURITY-BASELINE.md) | Firewall controls, SSH administration, secrets management, and security practices |
 
@@ -109,10 +109,12 @@ POWERCORE-DEDICATED-SERVER-INFRASTRUCTURE/
 │   ├── workflows/
 │   └── PULL_REQUEST_TEMPLATE.md
 ├── docs/
+│   ├── DEPLOYMENT-GUIDE.md
 │   ├── INFRASTRUCTURE-OVERVIEW.md
 │   ├── NETWORK-ARCHITECTURE.md
 │   └── SECURITY-BASELINE.md
 ├── scripts/
+│   ├── docs-check.py
 │   └── http-check.sh
 ├── CHANGELOG.md
 ├── CODE_OF_CONDUCT.md
