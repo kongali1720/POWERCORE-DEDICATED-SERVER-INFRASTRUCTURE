@@ -108,15 +108,15 @@ POWERCORE-DEDICATED-SERVER-INFRASTRUCTURE/
 ├── SECURITY.md
 ├── index.html
 └── .gitignore
+```
 
-
-🚀 Project Website
+## 🚀 Project Website
 The public-facing POWERCORE project page is published through GitHub Pages:
 
 Open POWERCORE Website
 
 The website presents the public server profile and infrastructure overview. Technical documentation remains available in the docs/ directory.
-🛡️ Public Repository Security Notice
+## 🛡️ Public Repository Security Notice
 Never publish:
 - Administrator source IP allowlists.
 - Private IP addresses and confidential internal network maps.
@@ -124,12 +124,12 @@ Never publish:
 - SSH private keys or server credentials.
 - API secrets and access tokens.
 - Unredacted logs or sensitive configuration backups.
-⚠️ Operational Disclaimer
+## ⚠️ Operational Disclaimer
 This repository documents infrastructure and connectivity. It is not a bank-issued confirmation, proof of funds, payment authorization, settlement confirmation, security certification, or independent verification of financial transactions.
 
 All service availability and transaction authorization must be independently verified through the relevant systems and institutions.
 
-☕ Support the Project
+## ☕ Support the Project
 If this project has helped your research, learning, or security operations, consider supporting its continued development.
 
 <div align="center">
