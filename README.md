@@ -25,6 +25,13 @@
   <img src="https://img.shields.io/badge/FORMAT-HTML5%20%7C%20MARKDOWN-orange?style=flat-square">
 </p>
 
+
+<p align="center">
+  <a href="https://kongali1720.github.io/POWERCORE-DEDICATED-SERVER-INFRASTRUCTURE/">
+    <img src="https://img.shields.io/badge/POWERCORE-WEBSITE%20LIVE-00C853?style=for-the-badge&logo=githubpages&logoColor=white" alt="POWERCORE Website Live">
+  </a>
+</p>
+
 ---
 
 ## ⚡ Overview
