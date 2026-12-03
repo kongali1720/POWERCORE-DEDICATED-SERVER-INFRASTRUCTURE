@@ -1,37 +1,45 @@
 <p align="center">
-<img src="https://raw.githubusercontent.com/kongali1720/KongWallet-Payment-Gateway-API/main/kop_surat.jpg" width="100%">
+  <img src="https://raw.githubusercontent.com/kongali1720/KongWallet-Payment-Gateway-API/main/kop_surat.jpg" width="100%" alt="KONGALI1720 Header">
 </p>
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/kongali1720/kongali1720/main/kongali1720-github-profile-banner.png" width="100%" alt="KONGALI1720 Engineering Banner">
+  <img src="https://raw.githubusercontent.com/kongali1720/kongali1720/main/kongali1720-github-profile-banner.png" width="100%" alt="KONGALI1720 Engineering Banner">
 </p>
 
 <h1 align="center">POWERCORE — Dedicated Server Infrastructure</h1>
 
 <p align="center">
-<strong>PUBLIC SERVER IDENTIFICATION · NETWORK ENGINEERING · SECURE CONNECTIVITY</strong>
+  <strong>PUBLIC SERVER IDENTIFICATION · NETWORK ENGINEERING · SECURE CONNECTIVITY</strong>
 </p>
 
 <p align="center">
-<img src="https://img.shields.io/badge/POWERCORE-DEDICATED_SERVER-0A2540?style=for-the-badge">
-<img src="https://img.shields.io/badge/INFRASTRUCTURE-NETWORK_ENGINEERING-198754?style=for-the-badge">
-<img src="https://img.shields.io/badge/PLATFORM-UBUNTU_22.04-E95420?style=for-the-badge&logo=ubuntu&logoColor=white">
-<img src="https://img.shields.io/badge/SECURITY-SSH_FIREWALL-0057B8?style=for-the-badge">
+  <img src="https://img.shields.io/badge/POWERCORE-DEDICATED_SERVER-0A2540?style=for-the-badge">
+  <img src="https://img.shields.io/badge/INFRASTRUCTURE-NETWORK_ENGINEERING-198754?style=for-the-badge">
+  <img src="https://img.shields.io/badge/PLATFORM-UBUNTU_22.04-E95420?style=for-the-badge&logo=ubuntu&logoColor=white">
+  <img src="https://img.shields.io/badge/SECURITY-SSH_FIREWALL-0057B8?style=for-the-badge">
 </p>
 
 <p align="center">
-<img src="https://img.shields.io/badge/STATUS-DOCUMENTATION_ACTIVE-success?style=flat-square">
-<img src="https://img.shields.io/badge/MAINTAINED-BY_KONGALI1720-blue?style=flat-square">
-<img src="https://img.shields.io/badge/FORMAT-HTML5%20%7C%20MARKDOWN-orange?style=flat-square">
+  <img src="https://img.shields.io/badge/STATUS-DOCUMENTATION_ACTIVE-success?style=flat-square">
+  <img src="https://img.shields.io/badge/MAINTAINED-BY_KONGALI1720-blue?style=flat-square">
+  <img src="https://img.shields.io/badge/FORMAT-HTML5%20%7C%20MARKDOWN-orange?style=flat-square">
 </p>
 
 ---
 
 ## ⚡ Overview
 
-**POWERCORE** is a dedicated server infrastructure documentation project focused on public server identification, network architecture, access control, and secure connectivity.
+**POWERCORE** is a dedicated server infrastructure documentation project focused on server identification, network architecture, access control, firewall management, and secure connectivity.
 
-This repository provides a structured technical reference for server infrastructure, network operations, and service onboarding.
+This repository provides a public technical reference for the documented infrastructure. It separates verified server capabilities from services that remain planned, undeployed, or pending verification.
+
+## 🧭 Documentation Navigation
+
+| Document | Description |
+|---|---|
+| [Network Architecture](docs/NETWORK-ARCHITECTURE.md) | Current-state network diagram, planned architecture, network security, service readiness, and verification procedures |
+| [Infrastructure Overview](docs/INFRASTRUCTURE-OVERVIEW.md) | Server profile, network access summary, and infrastructure service status |
+| [Security Baseline](docs/SECURITY-BASELINE.md) | Firewall controls, SSH administration, secrets management, and security practices |
 
 ## 🌐 Public Server Identification
 
@@ -49,94 +57,79 @@ This repository provides a structured technical reference for server infrastruct
 
 ## 🧱 Infrastructure Scope
 
-- Dedicated VPS identification.
-- Server and operating-system inventory.
-- Network architecture documentation.
-- SSH access-control documentation.
-- Firewall policy overview.
-- Secure API and file-transfer service planning.
-- Infrastructure verification records.
+- Dedicated VPS identification and system inventory.
+- Network architecture and connectivity documentation.
+- SSH access-control and firewall policy documentation.
+- Secure file-transfer service planning and verification.
+- API and HTTPS service deployment planning.
+- Infrastructure verification and change records.
 
 ## 🔐 Security Principles
 
-- Restrict administrative access to authorized source addresses.
+- Restrict administrative access to authorized sources.
 - Protect passwords, API tokens, and private keys.
 - Keep private network information out of public documentation.
-- Apply firewall rules according to service requirements.
+- Apply firewall rules according to verified service requirements.
+- Expose only services that are required.
 - Verify services before declaring production readiness.
 - Separate public documentation from internal operational records.
 
 ## 🧪 Verification Status
 
-The initial infrastructure inspection confirmed:
+The documented initial infrastructure inspection confirmed:
 
 - Host firewall is active.
 - SSH is listening on TCP port 22.
 - Administrative SSH access was successfully tested from the configured network source.
 
-API, HTTPS application endpoints, and SFTP workflows remain subject to deployment and end-to-end testing.
+SFTP remains pending end-to-end verification. Nginx, API/FastAPI, and public HTTPS application endpoints have not been deployed.
+
+See the [Network Architecture](docs/NETWORK-ARCHITECTURE.md) for the detailed service-readiness table and planned infrastructure diagram.
 
 ## 📁 Repository Structure
 
 ```text
 POWERCORE-DEDICATED-SERVER-INFRASTRUCTURE/
-├── README.md
-├── index.html
+├── .github/
+│   ├── ISSUE_TEMPLATE/
+│   ├── workflows/
+│   └── PULL_REQUEST_TEMPLATE.md
 ├── docs/
 │   ├── INFRASTRUCTURE-OVERVIEW.md
+│   ├── NETWORK-ARCHITECTURE.md
 │   └── SECURITY-BASELINE.md
+├── scripts/
+│   └── http-check.sh
+├── CHANGELOG.md
+├── CODE_OF_CONDUCT.md
+├── CONTRIBUTING.md
+├── LICENSE
+├── README.md
+├── SECURITY.md
+├── index.html
 └── .gitignore
-```
 
-## 🚀 Project Website
 
-The `index.html` file will provide the public-facing POWERCORE server profile.
+🚀 Project Website
+The public-facing POWERCORE project page is published through GitHub Pages:
 
-GitHub Pages can be enabled through:
+Open POWERCORE Website
 
-**Settings → Pages → Deploy from a branch → main → /(root)**
-
-## 🛡️ Public Repository Security Notice
-
+The website presents the public server profile and infrastructure overview. Technical documentation remains available in the docs/ directory.
+🛡️ Public Repository Security Notice
 Never publish:
-
 - Administrator source IP allowlists.
-- Private IP addresses and internal network maps.
+- Private IP addresses and confidential internal network maps.
 - Router passwords, QR codes, IMEI, or serial numbers.
 - SSH private keys or server credentials.
 - API secrets and access tokens.
 - Unredacted logs or sensitive configuration backups.
-
-## ⚠️ Operational Disclaimer
-
-This repository documents infrastructure and connectivity. It is not a bank-issued confirmation, proof of funds, payment authorization, settlement confirmation, or independent verification of financial transactions.
+⚠️ Operational Disclaimer
+This repository documents infrastructure and connectivity. It is not a bank-issued confirmation, proof of funds, payment authorization, settlement confirmation, security certification, or independent verification of financial transactions.
 
 All service availability and transaction authorization must be independently verified through the relevant systems and institutions.
 
----
-
-## ☕ Support the Project
-
+☕ Support the Project
 If this project has helped your research, learning, or security operations, consider supporting its continued development.
 
-<div align="center">
-
-<a href="https://www.paypal.com/paypalme/bungtempong99">
-<img src="https://img.shields.io/badge/☕-Support_Development-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=000000">
-</a>
-
-</div>
-
-Your support helps sustain development, improve documentation,
-maintain existing projects, build new tools, and dedicate more time
-to open-source work.
-
----
-
-<div align="center">
-
-### BUILD · SECURE · ANALYZE · INNOVATE
-
-**KONGALI1720 — Engineering Beyond Boundaries**
-
-</div>
+Your support helps sustain development, improve documentation, maintain existing projects, build new tools, and dedicate more time to open-source work.
