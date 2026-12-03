@@ -37,7 +37,8 @@ This repository provides a public technical reference for the documented infrast
 
 | Document | Description |
 |---|---|
-| [Network Architecture](docs/NETWORK-ARCHITECTURE.md) | Current-state network diagram, planned architecture, network security, service readiness, and verification procedures |
+| [Network Architecture](docs/NETWORK-ARCHITECTURE.md) |
+| [Deployment Guide](docs/DEPLOYMENT-GUIDE.md) | Deployment procedures, service verification, backup, rollback, and operational readiness | Current-state network diagram, planned architecture, network security, service readiness, and verification procedures |
 | [Infrastructure Overview](docs/INFRASTRUCTURE-OVERVIEW.md) | Server profile, network access summary, and infrastructure service status |
 | [Security Baseline](docs/SECURITY-BASELINE.md) | Firewall controls, SSH administration, secrets management, and security practices |
 
